@@ -1,0 +1,22 @@
+[project]
+name = "lrf"
+version = "0.1.0"
+description = "JC-02 laser rangefinder lib and CLI tool"
+readme = "README.md"
+license = "AGPL-3.0-only"
+authors = [
+    { name = "Maurice-Pascal Sonnemann", email = "mpsonnemann@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "pyserial>=3.5",
+    "rich>=15.0.0",
+    "typer>=0.24.1",
+]
+
+[project.scripts]
+lrf = "lrf:main"
+
+[build-system]
+requires = ["uv_build>=0.10.10,<0.11.0"]
+build-backend = "uv_build"
