@@ -18,6 +18,13 @@ uv run lrf single /dev/ttyUSB0
 uv run lrf continuous /dev/ttyUSB0
 ```
 
+## Wiring
+
+Follow the obvious wiring diagram in the PDF manual, here are just some notes on the pinout:
+- Modules is **not** 5V tolerant. Connect to 3.3V only!
+- Power on must be connected to 3.3V and will respond with the init ok message.
+- FTDI adapters will **not** provide enough current to power the module, so you will need an external 3.3V to 3.8V (max!) power supply. Connect the grounds together.
+
 ## AI disclosure
 
 The code in this repo was written in tandem with AI assistance: to help understand the communication protocol, translate the manuals ot English, and generate code.
